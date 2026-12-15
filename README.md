@@ -55,3 +55,9 @@ Malaysian pre-university students (SPM/STPM/Matriculation) and their parents who
 - [x] **Data Quality & Bias Report:** [docs/week4_data_quality_report.md](docs/week4_data_quality_report.md)
 - **Quality-Gate Decision:** GO WITH CONDITIONS
 - **Outstanding Actions:** Fix `\u0000` PDF extraction errors (39 records) and improve chunk splitting before Topic 5.
+### Week 5: Model Selection Decision Record
+- [x] **Model Selection Decision Record:** [docs/week5_model_selection_decision_record.md](docs/week5_model_selection_decision_record.md)
+- **Decision:** Selected (provisional) — `Qwen2.5-1.5B-Instruct`
+- **Mini Evaluation:** 10/10 (100%) vs `gemini-3.8-flash` 3/10 (30%, 2 quota errors)
+- **Outstanding Actions:** Enforce citation contract (FR3/RAI2) and improve latency for NFR1 (`p90 < 5,000 ms`) in Topic 6
+

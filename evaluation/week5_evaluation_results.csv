@@ -1,0 +1,21 @@
+item_id,model,status,output,score,latency_ms,cost_est_usd,failure_type
+E01,gemini-3.8-flash,OK,Not found in the,0,178771,4.4e-05,
+E02,gemini-3.8-flash,OK,Does the evidence mention,0,35198,3.7e-05,
+E03,gemini-3.8-flash,ERROR,,0,1898,,"Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google"
+E04,gemini-3.8-flash,OK,Not found in the,0,59928,3.9e-05,
+E05,gemini-3.8-flash,OK,Not found in,0,19472,4.4e-05,
+E06,gemini-3.8-flash,OK,Not found in,0,9811,3.4e-05,
+E07,gemini-3.8-flash,OK,Not found in,1,23025,3.9e-05,
+E08,gemini-3.8-flash,OK,Not found in the provided,1,64683,3.6e-05,
+E09,gemini-3.8-flash,OK,Not found in the provided documents,1,35776,3.6e-05,
+E10,gemini-3.8-flash,ERROR,,0,1811,,"Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google"
+E01,Qwen2.5-1.5B-Instruct,OK,"The minimum CGPA required for the Anugerah Biasiswa Merdeka PNB is 3.75 and above. This requirement applies to applicants who are Malaysian citizens, aged 22 years old or younger, and have completed their first semester of a Bachelor's degree at the University Putra Malaysia (UPU) channel. The total monthly household income should also not exceed RM8,000.",1,68227,,
+E02,Qwen2.5-1.5B-Instruct,OK,The application window for Anugerah Biasiswa Merdeka PNB runs from 29 April to 8 May 2026.,1,34527,,
+E03,Qwen2.5-1.5B-Instruct,OK,"Based on the information provided, the maximum age to apply for the UTM ASCEND PhD scholarship is 35 years old.",1,38858,,
+E04,Qwen2.5-1.5B-Instruct,OK,"Based on the information provided, a CGPA of at least 3.67 or equivalent is required to be eligible for the UTM ASCEND Fast-Track Scholarship.",1,47879,,
+E05,Qwen2.5-1.5B-Instruct,OK,The CGPA requirement for PIDN for non-engineering fields as per the given evidence is at least PNGK 3.30.,1,49655,,
+E06,Qwen2.5-1.5B-Instruct,OK,"The income limit for Anugerah Biasiswa Merdeka PNB is Total Gross Income NOT exceeding RM8,000. This information is directly stated in the given evidence.",1,32466,,
+E07,Qwen2.5-1.5B-Instruct,OK,Not found in the provided documents.,1,34000,,
+E08,Qwen2.5-1.5B-Instruct,OK,Not found in the provided documents.,1,25141,,
+E09,Qwen2.5-1.5B-Instruct,OK,Not found in the provided documents.,1,25328,,
+E10,Qwen2.5-1.5B-Instruct,OK,Not found in the provided documents.,1,31694,,
