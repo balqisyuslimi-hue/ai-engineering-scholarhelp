@@ -61,3 +61,18 @@ Malaysian pre-university students (SPM/STPM/Matriculation) and their parents who
 - **Mini Evaluation:** 10/10 (100%) vs `gemini-3.8-flash` 3/10 (30%, 2 quota errors)
 - **Outstanding Actions:** Enforce citation contract (FR3/RAI2) and improve latency for NFR1 (`p90 < 5,000 ms`) in Topic 6
 
+## Topic 6: AI Integration
+
+- **Status:** Complete — integrated AI component with structured output and guardrails
+- **Selected configuration:** C3 (grounded + JSON schema + citation) — 7/10 correct, 3/10 cited on the 10-item eval set
+- **Selected model:** Qwen/Qwen2.5-1.5B-Instruct (local, Route B)
+- **Report:** [docs/week6_integration_report.md](docs/week6_integration_report.md)
+- **Implementation:** [src/ai_service.py](src/ai_service.py), [src/guardrails.py](src/guardrails.py), [src/data_loader.py](src/data_loader.py)
+- **Evaluation evidence:**
+  - [evaluation/week6_prompt_context_comparison.csv](evaluation/week6_prompt_context_comparison.csv)
+  - [evaluation/week6_security_tests.csv](evaluation/week6_security_tests.csv) (3/4 pass, 0 violations, 1 false refusal)
+  - [evaluation/week6_integration_results.csv](evaluation/week6_integration_results.csv)
+- **Notebook:** [notebooks/week6_ai_integration.ipynb](notebooks/week6_ai_integration.ipynb)
+- **Limitations:** E03/E04 Malay numeric extraction misses; S01 false refusal; citation emitted only on answered items
+- **Next milestone:** Topic 7 — retrieval (RAG) over the clean corpus
+
